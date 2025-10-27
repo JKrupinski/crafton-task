@@ -1,0 +1,50 @@
+.link {
+  &__iconOuter {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    border: 8px solid var(--color-stroke-subtle);
+    border-radius: 50%;
+    transition: all var(--transition-normal);
+  }
+
+  &__iconInner {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 34px;
+    height: 34px;
+    background: var(--color-surface-medium);
+    border-radius: 50%;
+  }
+
+  &__iconSign {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--color-primary);
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  &--icon {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    transition: all var(--transition-normal);
+
+    &:hover {
+      .icon {
+        fill: var(--color-surface-alt);
+      }
+    }
+
+    &:active {
+      .link__iconOuter {
+        border-width: 0;
+      }
+    }
+  }
+}

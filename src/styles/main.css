@@ -1,0 +1,68 @@
+/* Import base styles */
+@import '@styles/base/variables';
+@import '@styles/base/reset';
+@import '@styles/base/typography';
+
+/* Import components */
+@import '@styles/components/button';
+@import '@styles/components/nav';
+@import '@styles/components/dropdown';
+@import '@styles/components/mobile-menu';
+@import '@styles/components/slider';
+@import '@styles/components/card';
+@import '@styles/components/link';
+@import '@styles/components/form/form.css';
+
+/* Import layouts */
+@import '@styles/layouts/header';
+@import './layouts/hero.css';
+@import './layouts/investments.css';
+@import './layouts/guide.css';
+@import './layouts/contact.css';
+@import './layouts/footer.css';
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+
+  @media (min-width: 1440px) {
+    padding: 0;
+  }
+}
+
+.sr-only {
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  position: absolute;
+  overflow: hidden;
+}
+
+.icon {
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+  transition: all var(--transition-normal);
+}
+
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: var(--color-primary);
+  color: var(--color-white);
+  padding: 8px 16px;
+  text-decoration: none;
+  z-index: 9999;
+  border-radius: var(--radius-sm);
+}
+
+.skip-link:focus {
+  top: var(--spacing-sm);
+  left: var(--spacing-sm);
+}

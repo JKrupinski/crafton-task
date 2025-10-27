@@ -1,0 +1,40 @@
+.guide {
+  padding: 0 0 var(--spacing-xl);
+
+  &__title {
+    font-size: 2rem; /* 32px */
+    line-height: 120%;
+    padding: 0 0 var(--spacing-md);
+
+    @media (min-width: 1025px) {
+      font-size: 2.625rem;
+      padding: 0 0 var(--spacing-xl);
+    }
+
+    &--wrap {
+      @media (min-width: 1025px) {
+        display: block;
+      }
+    }
+  }
+
+  &__cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+    padding: 0 0 var(--spacing-xl);
+
+    @media (min-width: 769px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (min-width: 1025px) {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: center;
+  }
+}

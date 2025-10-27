@@ -1,0 +1,23 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-stroke);
+  padding: 1.5rem;
+
+  &__title {
+    padding: 0 0 var(--spacing-md);
+    font-size: 1.125rem; /* 18px */
+    line-height: 160%;
+    text-transform: uppercase;
+
+    @media (min-width: 1025px) {
+      min-height: 107px;
+    }
+  }
+
+  &__button {
+    margin: var(--spacing-lg) 0 0 0;
+  }
+}

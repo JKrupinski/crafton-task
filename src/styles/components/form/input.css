@@ -1,0 +1,42 @@
+.input {
+  border: 1px solid var(--color-stroke);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem;
+  color: var(--color-dark);
+  background-color: var(--color-white);
+
+  &::placeholder {
+    color: var(--color-text);
+    line-height: 1.625rem;
+    letter-spacing: -2%;
+  }
+
+  &:focus {
+    outline: none;
+    border-color: var(--color-primary);
+
+    &::placeholder {
+      color: var(--color-dark);
+    }
+  }
+
+  &:disabled {
+    border-color: var(--color-stroke-light);
+    cursor: not-allowed;
+
+    &::placeholder {
+      color: var(--color-surface-medium);
+    }
+  }
+
+  &--error,
+  &--error:focus {
+    border-color: var(--color-stroke-error);
+    color: var(--color-error);
+    background-color: rgba(179, 38, 30, 0.1);
+
+    &::placeholder {
+      color: var(--color-error);
+    }
+  }
+}

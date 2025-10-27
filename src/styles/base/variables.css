@@ -1,0 +1,68 @@
+:root {
+  /* Primary Colors */
+  --color-primary: #316faf;
+  --color-primary-hovered: #215183;
+  --color-primary-clicked: #16395c;
+
+  /* Text Colors */
+  --color-text: #4d4d4d;
+  --color-text-on-dark: #e3e3e3;
+  --color-error: #b3261e;
+
+  /* Heading Colors */
+  --color-dark: #11273d;
+  --color-white: #ffffff;
+
+  /* Background Colors */
+  --color-surface-subtle: #ecf4fa;
+  --color-surface-alt: #f6fbff;
+  --color-surface-inner-dark: #3c536a;
+  --color-surface-light: #fefefe;
+  --color-surface-medium: #bfd2e6;
+
+  /* Stroke Colors */
+  --color-stroke: #d3e0eb;
+  --color-stroke-light: #ebf3fa;
+  --color-stroke-subtle: #eef6ff;
+  --color-stroke-on-dark: #5d6f80;
+  --color-stroke-error: #852221;
+  --color-icon-stroke-on-dark: #283c50;
+
+  /* Gradient */
+  --gradient-section-soft-fade: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #ecf4fa 100%
+  );
+
+  /* Typography */
+  --font-primary: 'Instrument Sans', sans-serif;
+  --font-secondary: 'Clash Display', sans-serif;
+  --font-size-button: 0.9375rem; /* 15px */
+
+  /* Spacing */
+  --spacing-xs: 0.25rem; /* 4px */
+  --spacing-sm: 0.625rem; /* 10px */
+  --spacing-md: 1.25rem; /* 20px */
+  --spacing-lg: 2rem; /* 32px */
+  --spacing-xl: 5rem; /* 80px */
+
+  /* Border Radius */
+  --radius-sm: 0.5rem; /* 8px */
+  --radius-md: 0.75rem; /* 12px */
+  --radius-lg: 0.875rem; /* 14px */
+  --radius-xl: 1rem; /* 16px */
+  --radius-2xl: 2rem; /* 32px */
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05);
+
+  /* Transitions */
+  --transition-fast: 150ms ease-in-out;
+  --transition-normal: 250ms ease-in-out;
+  --transition-slow: 350ms ease-in-out;
+}

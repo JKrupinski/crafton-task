@@ -1,0 +1,7 @@
+.label {
+  font-family: var(--font-secondary);
+  font-size: 0.875rem;
+  color: var(--color-text);
+  line-height: 1.25rem;
+  letter-spacing: -2%;
+}

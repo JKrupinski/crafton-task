@@ -1,0 +1,33 @@
+.contact {
+  background-color: var(--color-surface-subtle);
+  padding: var(--spacing-xl) 0;
+
+  &__title {
+    font-size: 2rem; /* 32px */
+    line-height: 120%;
+    padding: 0 0 var(--spacing-md);
+
+    @media (min-width: 1025px) {
+      font-size: 2.625rem; /* 42px */
+    }
+  }
+
+  &__subtitle {
+    font-size: 1.125rem; /* 18px */
+    line-height: 160%;
+  }
+
+  &__wrapper {
+    background-color: var(--color-surface-alt);
+    border-radius: var(--radius-lg);
+    padding: 2.875rem var(--spacing-lg);
+  }
+
+  &__formWrapper {
+    padding: 2.625rem 0;
+  }
+
+  &__radio {
+    padding: var(--spacing-md) 0 0;
+  }
+}

@@ -1,0 +1,28 @@
+@import './input.css';
+@import './textarea.css';
+@import './radio.css';
+@import './label.css';
+
+.form {
+  &__row {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    padding: 0 0 var(--spacing-md);
+
+    @media (min-width: 1025px) {
+      flex-direction: row;
+    }
+  }
+
+  &__group {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+
+    &--fixed {
+      max-width: 320px;
+    }
+  }
+}

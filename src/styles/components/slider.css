@@ -1,0 +1,128 @@
+@import "swiper/css";
+@import "swiper/css/navigation";
+@import "swiper/css/pagination";
+@import "swiper/css/effect-fade";
+
+:root {
+  --swiper-navigation-size: 53px;
+  --swiper-pagination-color: var(--color-primary);
+}
+
+.slider {
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-stroke);
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column-reverse;
+
+    @media (min-width: 1025px) {
+      flex-direction: row;
+      /* gap: 2rem; */
+    }
+  }
+
+  &__content {
+    padding: 2.25rem;
+    min-width: 42%;
+  }
+
+  &__location {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: 0 0 var(--spacing-sm);
+  }
+
+  &__locationText {
+    font-family: var(--font-secondary);
+    font-size: 0.9375rem; /* 15px */
+  }
+
+  &__title {
+    font-size: 1.5rem; /* 24px */
+
+    @media (min-width: 1025px) {
+      font-size: 2rem; /* 32px */
+    }
+
+    padding: 0 0 var(--spacing-sm);
+  }
+
+  &__description {
+    padding: 0 0 var(--spacing-sm);
+
+    @media (min-width: 1025px) {
+      padding: 0 var(--spacing-lg) var(--spacing-sm) 0;
+    }
+  }
+
+  &__button {
+    margin: 2rem 0 0 0;
+  }
+
+  &__navigation {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    display: none;
+    gap: var(--spacing-sm);
+
+    @media (min-width: 1025px) {
+      display: flex;
+    }
+
+    .slider__buttonPrev,
+    .slider__buttonNext {
+      right: 0;
+      left: 2.25rem;
+      bottom: 2.25rem;
+    }
+  }
+
+  &__pagination {
+    @media (min-width: 1025px) {
+      display: none;
+    }
+  }
+
+  &__buttonPrev,
+  &__buttonNext {
+    position: relative;
+    border: 1px solid var(--color-dark);
+    border-radius: 100%;
+    transition: all var(--transition-normal);
+
+    .swiper-nav-icon {
+      width: 7px;
+      fill: var(--color-dark);
+      transition: all var(--transition-normal);
+    }
+
+    &:hover {
+      border-color: var(--color-stroke-on-dark);
+
+      .swiper-nav-icon {
+        fill: var(--color-stroke-on-dark);
+      }
+    }
+
+    &:active {
+      border-color: var(--color-text-on-dark);
+
+      .swiper-nav-icon {
+        fill: var(--color-text-on-dark);
+      }
+    }
+
+    &.swiper-button-disabled {
+      opacity: 0.25;
+    }
+  }
+}
+
+.swiper-wrapper {
+  @media (min-width: 1025px) {
+    max-height: 540px;
+  }
+}
